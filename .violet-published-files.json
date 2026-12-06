@@ -1,0 +1,10 @@
+[
+  "Cargo.toml",
+  "LICENSE",
+  "README.md",
+  "app.txt",
+  "manifest.txt",
+  "src/main.rs",
+  "src/persistence.rs",
+  "src/session.rs"
+]
